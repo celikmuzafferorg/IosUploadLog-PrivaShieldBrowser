@@ -1,0 +1,13 @@
+Command line invocation:
+    /Applications/Xcode_27.1.app/Contents/Developer/usr/bin/xcodebuild -list -workspace /Users/runner/work/PrivaShieldBrowser/PrivaShieldBrowser/PrivaShieldBrowser.xcworkspace
+
+Information about workspace "PrivaShieldBrowser":
+    Schemes:
+        MProKit
+        Pods-PrivaShieldBrowser
+        Pods-PrivaShieldBrowser_Test
+        PrivaShieldBrowser
+        PrivaShieldBrowser_Test
+        UMCommon
+        UMDevice
+
